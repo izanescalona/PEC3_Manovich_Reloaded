@@ -108,6 +108,20 @@ Este caso ejemplifica cómo la hibridación de medios permite transformar la rep
 
 ## Referencias bibliográficas
 
+- Apple. (2026, 15 de diciembre). *Apple Music estrena Selfie Sing*. Apple Newsroom. https://www.apple.com/es/newsroom/2026/12/apple-music-introduces-selfie-sing/
+
+- Manovich, L. (2013). *El software toma el mando* (Y. Garcia Porres, trad.). Editorial UOC.
+
+- Microsoft Flight Simulator. (s. f.). *Microsoft Flight Simulator 2024*. https://www.flightsimulator.com/microsoft-flight-simulator-2024/
+
+- Microsoft Flight Simulator Team. (2024, 19 de septiembre). *Microsoft Flight Simulator 2024: The many enhancements that make this the most ambitious flight sim ever*. https://www.flightsimulator.com/msfs2024-preorder-now-available/
+
+- Neumann, J. (2024, 19 de noviembre). *¡Microsoft Flight Simulator 2024 ya está disponible!*. Xbox Wire. https://news.xbox.com/es-latam/2024/11/19/microsoft-flight-simulator-2024-ya-esta-disponible/
+
+- OpenAI. (2026). *ChatGPT (GPT-6.2)* [Modelo de lenguaje extenso]. https://chatgpt.com/
+
+---
+
 ## Declaración de uso de inteligencia artificial
 
 ## Licencia Creative Commons
