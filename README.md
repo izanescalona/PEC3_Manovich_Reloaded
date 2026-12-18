@@ -124,7 +124,13 @@ Este caso ejemplifica cómo la hibridación de medios permite transformar la rep
 
 ## Declaración de uso de inteligencia artificial
 
-## Licencia Creative Commons
+Para la elaboración de esta actividad se ha utilizado ChatGPT (OpenAI, 2026) como herramienta de apoyo académico, principalmente para la selección de los casos de estudio, la búsqueda de fuentes documentales, la organización del contenido y la estructuración del documento en formato Markdown.
+
+Asimismo, se ha utilizado para desarrollar borradores a partir de las reflexiones planteadas, facilitar su relación con los conceptos teóricos de Lev Manovich y mejorar la coherencia, la expresión escrita y la presentación del trabajo.
+
+El uso de esta herramienta se ha orientado a facilitar el proceso de elaboración de la actividad y servir de apoyo al análisis y la reflexión personal.
+
+---
 
 ## Licencia Creative Commons
 
