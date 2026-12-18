@@ -125,3 +125,19 @@ Este caso ejemplifica cómo la hibridación de medios permite transformar la rep
 ## Declaración de uso de inteligencia artificial
 
 ## Licencia Creative Commons
+
+## Licencia Creative Commons
+
+<p align="center">
+  <a href="https://creativecommons.org/licenses/by/4.0/deed.es">
+    <img src="https://licensebuttons.net/l/by/4.0/88x31.png" alt="Creative Commons CC BY 4.0">
+  </a>
+</p>
+
+Los contenidos originales de este trabajo se publican bajo la licencia [Creative Commons Reconocimiento 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es).
+
+Esta licencia permite compartir, reproducir y adaptar el contenido, siempre que se reconozca adecuadamente la autoría original, se incluya un enlace a la licencia y se indiquen las modificaciones realizadas.
+
+Las imágenes, marcas y recursos pertenecientes a terceros conservan sus respectivos derechos y no están sujetos a esta licencia.
+
+© 2026 Izan Escalona Dávila.
