@@ -59,10 +59,51 @@ Desde mi perspectiva, supone tanto un avance tecnológico como una estrategia em
 
 ### Introducción y contextualización
 
+La representación del territorio ha experimentado una importante transformación a lo largo de los últimos años. Los mapas tradicionales han evolucionado hacia plataformas digitales capaces de incorporar imágenes aéreas, datos geográficos y reconstrucciones tridimensionales de espacios reales.
+
+Microsoft Flight Simulator 2024, desarrollado por Asobo Studio y publicado el 19 de noviembre de 2024, constituye un ejemplo de esta evolución. El videojuego permite pilotar diferentes aeronaves y explorar una recreación digital del planeta mediante la integración de tecnologías como la fotogrametría, la cartografía digital, la generación procedural de escenarios y la simulación física y meteorológica (Neumann, 2024; Microsoft Flight Simulator, s. f.).
+
+<p align="center">
+  <img src="https://flightsimulator.azureedge.net/wp-content/uploads/2024/09/MSFS2024_AmphibousAerospace_HU16_Albatross-70535649748de3234831-1900x1080-1.jpg" width="450" alt="Aeronave en Microsoft Flight Simulator 2024">
+</p>
+
+<p align="center">
+  <sub>Figura 3. Simulación de vuelo en Microsoft Flight Simulator 2024. Fuente: Microsoft Flight Simulator Team (2024).</sub>
+</p>
+
+Su principal interés reside en que no se limita a representar el territorio, sino que permite experimentar e interactuar con él.
+
 ### Análisis de la hibridación
+
+En *El software toma el mando*, Lev Manovich (2013) analiza Google Earth como un ejemplo de hibridación entre la cartografía, las imágenes satelitales, la fotografía y los gráficos tridimensionales. La integración de estos medios permite generar una representación del territorio que supera las posibilidades de un mapa convencional.
+
+Microsoft Flight Simulator 2024 puede interpretarse como una evolución de este concepto, incorporando a la representación geográfica las técnicas propias de los videojuegos y la simulación.
+
+El software combina información procedente del mundo real con elementos generados digitalmente para construir un entorno tridimensional navegable. A su vez, integra sistemas que simulan el comportamiento de las aeronaves y las condiciones atmosféricas, permitiendo que las acciones del usuario tengan consecuencias dentro del entorno virtual.
+
+<p align="center">
+  <img src="https://flightsimulator.azureedge.net/wp-content/uploads/2024/09/ForestLake_MSFS_2024-8947485a18dbf08ea082-1900x1080-1.jpg" width="450" alt="Recreación digital de un entorno natural en Microsoft Flight Simulator 2024">
+</p>
+
+<p align="center">
+  <sub>Figura 4. Recreación tridimensional del territorio y sus elementos naturales. Fuente: Microsoft Flight Simulator Team (2024).</sub>
+</p>
+
+La hibridación no consiste únicamente en mostrar diferentes tipos de información en una misma interfaz. Los datos geográficos, los componentes visuales y los modelos físicos interactúan entre sí para producir una experiencia dinámica.
+
+De este modo, técnicas que originalmente pertenecían a disciplinas diferentes, como la cartografía, la fotografía, la informática gráfica y la simulación aeronáutica, convergen mediante el software y generan una nueva forma de explorar y experimentar el territorio.
 
 ### Reflexión personal
 
+Desde el ámbito de la movilidad y el desarrollo de aplicaciones, resulta especialmente interesante observar cómo la información geográfica puede transformarse en una experiencia interactiva. Los datos dejan de tener únicamente una función informativa y se convierten en la base de un entorno donde el usuario puede tomar decisiones y explorar diferentes situaciones.
+
+Microsoft Flight Simulator 2024 también permite reflexionar sobre las posibilidades educativas de estas tecnologías. Además del entretenimiento, un entorno virtual puede facilitar el conocimiento del territorio y la familiarización con determinados aspectos del transporte y la navegación.
+
+No obstante, una representación digital sigue siendo una interpretación del mundo real, condicionada por la calidad de los datos y las limitaciones del software. Por ello, no debe confundirse una simulación recreativa con una experiencia profesional real.
+
+Este caso ejemplifica cómo la hibridación de medios permite transformar la representación de la realidad en una experiencia participativa, ampliando las posibilidades del software como herramienta cultural, educativa y de entretenimiento.
+
+---
 ---
 
 ## Referencias bibliográficas
