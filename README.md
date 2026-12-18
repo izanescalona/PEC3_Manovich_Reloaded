@@ -1,13 +1,32 @@
-# Manovich Reloaded: dos nuevos casos de hibridación
+<div align="center">
 
-**Autor:** Izan Escalona Dávila  
-**Asignatura:** Cultura Digital  
-**Universitat Oberta de Catalunya (UOC)**  
-**Fecha:** 18 de diciembre de 2026
+<h1>Manovich Reloaded</h1>
+<h3>Dos nuevos casos de hibridación digital</h3>
+
+<p><strong>PEC3 · Cultura Digital · Grado en Multimedia</strong></p>
+
+<p>Izan Escalona Dávila<br>
+Universitat Oberta de Catalunya (UOC)<br>
+Diciembre 2026</p>
+
+</div>
+
+---
+
+## Contenidos
+
+- [Caso 1. Apple Music Selfie Sing](#caso-1-apple-music-selfie-sing)
+- [Caso 2. Microsoft Flight Simulator 2024](#caso-2-microsoft-flight-simulator-2024)
+- [Comparación de los casos](#comparación-de-los-casos)
+- [Referencias bibliográficas](#referencias-bibliográficas)
+- [Declaración de uso de inteligencia artificial](#declaración-de-uso-de-inteligencia-artificial)
+- [Licencia Creative Commons](#licencia-creative-commons)
 
 ---
 
 ## Caso 1. Apple Music Selfie Sing
+
+> Del consumo musical a la creación audiovisual.
 
 ### Introducción y contextualización
 
@@ -45,6 +64,20 @@ El software actúa como elemento integrador de estos medios, coordinando sus fun
 
 Además, la posibilidad de compartir las grabaciones introduce una dimensión social que amplía la experiencia más allá del consumo individual.
 
+#### Esquema de hibridación
+
+```mermaid
+graph TD
+    A["Reproducción musical"] --> E["Apple Music Selfie Sing"]
+    B["Karaoke y letras sincronizadas"] --> E
+    C["Grabación audiovisual"] --> E
+    D["Procesamiento de audio"] --> E
+    E --> F["Creación audiovisual participativa"]
+    F --> G["Difusión y compartición"]
+```
+
+*Figura 3. Esquema conceptual de la hibridación de Selfie Sing, elaborado con apoyo de inteligencia artificial.*
+
 ### Reflexión personal
 
 Uno de los aspectos que más me llama la atención es la evolución de la versatilidad de los dispositivos. Mientras que los primeros iPod estaban destinados principalmente a la reproducción musical, el iPhone incorporó esta capacidad como una función más. Actualmente, Apple ha conseguido ampliar esa funcionalidad hasta transformar al consumidor en un participante activo de la plataforma.
@@ -57,6 +90,8 @@ Desde mi perspectiva, supone tanto un avance tecnológico como una estrategia em
 
 ## Caso 2. Microsoft Flight Simulator 2024
 
+> De la cartografía digital a la simulación interactiva.
+
 ### Introducción y contextualización
 
 La representación del territorio ha experimentado una importante transformación a lo largo de los últimos años. Los mapas tradicionales han evolucionado hacia plataformas digitales capaces de incorporar imágenes aéreas, datos geográficos y reconstrucciones tridimensionales de espacios reales.
@@ -68,7 +103,7 @@ Microsoft Flight Simulator 2024, desarrollado por Asobo Studio y publicado el 19
 </p>
 
 <p align="center">
-  <sub>Figura 3. Simulación de vuelo en Microsoft Flight Simulator 2024. Fuente: Microsoft Flight Simulator Team (2024).</sub>
+  <sub>Figura 4. Simulación de vuelo en Microsoft Flight Simulator 2024. Fuente: Microsoft Flight Simulator Team (2024).</sub>
 </p>
 
 Su principal interés reside en que no se limita a representar el territorio, sino que permite experimentar e interactuar con él.
@@ -86,12 +121,26 @@ El software combina información procedente del mundo real con elementos generad
 </p>
 
 <p align="center">
-  <sub>Figura 4. Recreación tridimensional del territorio y sus elementos naturales. Fuente: Microsoft Flight Simulator Team (2024).</sub>
+  <sub>Figura 5. Recreación tridimensional del territorio y sus elementos naturales. Fuente: Microsoft Flight Simulator Team (2024).</sub>
 </p>
 
 La hibridación no consiste únicamente en mostrar diferentes tipos de información en una misma interfaz. Los datos geográficos, los componentes visuales y los modelos físicos interactúan entre sí para producir una experiencia dinámica.
 
 De este modo, técnicas que originalmente pertenecían a disciplinas diferentes, como la cartografía, la fotografía, la informática gráfica y la simulación aeronáutica, convergen mediante el software y generan una nueva forma de explorar y experimentar el territorio.
+
+#### Esquema de hibridación
+
+```mermaid
+graph TD
+    A["Cartografía y datos geográficos"] --> E["Microsoft Flight Simulator 2024"]
+    B["Fotogrametría y gráficos 3D"] --> E
+    C["Simulación física y meteorológica"] --> E
+    D["Interacción del jugador"] --> E
+    E --> F["Representación interactiva del territorio"]
+    F --> G["Exploración y simulación virtual"]
+```
+
+*Figura 6. Esquema conceptual de la hibridación de Flight Simulator 2024, elaborado con apoyo de inteligencia artificial.*
 
 ### Reflexión personal
 
@@ -104,6 +153,17 @@ No obstante, una representación digital sigue siendo una interpretación del mu
 Este caso ejemplifica cómo la hibridación de medios permite transformar la representación de la realidad en una experiencia participativa, ampliando las posibilidades del software como herramienta cultural, educativa y de entretenimiento.
 
 ---
+
+## Comparación de los casos
+
+| Aspecto | Apple Music Selfie Sing | Microsoft Flight Simulator 2024 |
+| :--- | :--- | :--- |
+| Ámbito | Música y creación audiovisual | Cartografía y simulación |
+| Medios integrados | Audio, texto, vídeo y karaoke | Fotografía, cartografía, gráficos 3D y videojuegos |
+| Papel del software | Sincronización y procesamiento audiovisual | Reconstrucción digital y simulación física |
+| Papel del usuario | Intérprete y creador de contenido | Piloto y explorador virtual |
+| Resultado de la hibridación | Experiencia musical participativa | Experiencia interactiva del territorio |
+
 ---
 
 ## Referencias bibliográficas
@@ -126,9 +186,9 @@ Este caso ejemplifica cómo la hibridación de medios permite transformar la rep
 
 Para la elaboración de esta actividad se ha utilizado ChatGPT (OpenAI, 2026) como herramienta de apoyo académico, principalmente para la selección de los casos de estudio, la búsqueda de fuentes documentales, la organización del contenido y la estructuración del documento en formato Markdown.
 
-Asimismo, se ha utilizado para desarrollar borradores a partir de las reflexiones planteadas, facilitar su relación con los conceptos teóricos de Lev Manovich y mejorar la coherencia, la expresión escrita y la presentación del trabajo.
+Asimismo, se ha utilizado para desarrollar borradores de los ensayos, facilitar su relación con los conceptos teóricos de Lev Manovich y mejorar la coherencia, la expresión escrita y la presentación del trabajo.
 
-El uso de esta herramienta se ha orientado a facilitar el proceso de elaboración de la actividad y servir de apoyo al análisis y la reflexión personal.
+También se ha empleado como apoyo para la elaboración de los esquemas conceptuales, la tabla comparativa y las propuestas gráficas de presentación.
 
 ---
 
@@ -146,4 +206,9 @@ Esta licencia permite compartir, reproducir y adaptar el contenido, siempre que 
 
 Las imágenes, marcas y recursos pertenecientes a terceros conservan sus respectivos derechos y no están sujetos a esta licencia.
 
+---
+
+<p align="center">
+  <sub>PEC3 · Cultura Digital · Universitat Oberta de Catalunya</sub>
+</p>
 © 2026 Izan Escalona Dávila.
