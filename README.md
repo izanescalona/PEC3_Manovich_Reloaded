@@ -9,6 +9,14 @@
 
 ## Caso 1. Apple Music Selfie Sing
 
+![Apple Music Selfie Sing](https://www.apple.com/newsroom/images/2026/12/apple-music-introduces-selfie-sing/article/Apple-Music-Selfie-Sing_big.jpg.large.jpg)
+
+*Figura 1. Apple Music Selfie Sing. Fuente: Apple Newsroom (2026).*
+
+![Apple Music Sing y Cámara de Continuidad](https://www.apple.com/newsroom/images/2026/12/apple-music-introduces-selfie-sing/article/Apple-Music-Selfie-Sing-with-Continuity-Camera_big.jpg.large.jpg)
+
+*Figura 2. Integración de Apple Music Sing con el iPhone y Apple TV. Fuente: Apple Newsroom (2026).*
+
 ### Introducción y contextualización
 
 La evolución tecnológica en el ámbito musical me parece especialmente interesante. Hemos pasado de adquirir canciones y álbumes individualmente a disponer de extensos catálogos musicales mediante una suscripción mensual a plataformas como Apple Music o Spotify. Con la llegada de estos servicios, parecía que la experiencia de consumo musical había alcanzado un punto difícil de superar.
